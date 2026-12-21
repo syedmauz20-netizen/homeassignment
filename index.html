@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home Assignment: homework and assignment help in any subject</title>
+<meta name="description" content="Tutoring, worked solutions, editing and code review for school, college and university students worldwide. Send your task and get a price first.">
+<link rel="icon" href="assets/favicon.svg">
+<link rel="preload" href="assets/gabarito.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/style.css">
+<link rel="expect" href="#end" blocking="render">
+<script src="assets/transitions.js"></script>
+<script src="assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="head cobalt dark">
+<header class="wrap top">
+  <a class="logo" href="index.html">Home Assignment</a>
+  <nav class="links" aria-label="Main"><a href="services.html">Services</a><a href="subjects.html">Subjects</a><a href="examples.html">Examples</a><a href="how-it-works.html">How it works</a><a href="pricing.html">Pricing</a></nav>
+  <a class="btn small" href="request.html">Get a quote</a>
+  <button class="menu-btn" type="button" popovertarget="menu" aria-label="Open menu"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M3 8h18M3 16h18" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg></button>
+</header>
+<nav class="menu" id="menu" popover aria-label="Menu">
+  <button type="button" popovertarget="menu" popovertargetaction="hide">Close</button>
+  <a href="services.html">Services</a><a href="subjects.html">Subjects</a><a href="examples.html">Examples</a><a href="how-it-works.html">How it works</a><a href="pricing.html">Pricing</a><a href="faq.html">FAQ</a><a href="request.html">Get a quote</a>
+</nav>
+<div class="wrap hero">
+  <div>
+    <h1>Understand your assignment, then finish it.</h1>
+    <p class="lead">Tell us where you’re stuck. A subject tutor explains the method, reviews your draft or works through it with you.</p>
+    <form class="ask" action="request.html"><label class="sr" for="ask-hero">Subject or topic</label><input id="ask-hero" name="subject" placeholder="Calculus, essay, Python…" required><button class="btn">Get a quote<svg class="arrow" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button></form>
+    <p>You see the price before anything starts.</p>
+  </div>
+  <div class="binder">
+    <div class="b-back"></div>
+    <div class="sheet" id="sheet-maths" data-pos="0"><p class="sheet-q">Find the turning points of f(x) = x³ − 3x² + 1</p><div><p class="work">x = 0 or x = 2</p><p class="why">The slope is zero at a turning point.</p></div><div><p class="work">f″(0) = −6, so (0, 1) is a maximum</p><p class="why">f″(x) = 6x − 6. Negative means the curve bends down.</p></div><div><p class="work">f″(2) = 6, so (2, −3) is a minimum</p><p class="why">Positive means the curve bends up.</p></div></div>
+    <div class="sheet" id="sheet-computing" data-pos="1"><p class="sheet-q">Why does this average function crash on some inputs?</p><div><pre><code>def average(marks):
+    return sum(marks) / len(marks)</code></pre><p class="why">Start from the code as written.</p></div><div><pre><code>average([])  # ZeroDivisionError</code></pre><p class="why">Try the smallest input. An empty list has length 0.</p></div><div><pre><code>def average(marks):
+    if not marks:
+        return None
+    return sum(marks) / len(marks)</code></pre><p class="why">Handle the empty list before dividing.</p></div></div>
+    <div class="sheet" id="sheet-humanities" data-pos="2"><p class="sheet-q">“My teacher says my thesis is too vague.” How do you sharpen it?</p><div><p class="work">Social media is bad for teenagers in many ways.</p><p class="why">The draft. It’s too broad to prove in one essay.</p></div><div><p class="work">Which effect? On whom? Why does it happen?</p><p class="why">Ask three questions to narrow it.</p></div><div><p class="work">Late-night phone use hurts teenagers’ schoolwork because it cuts into their sleep.</p><p class="why">One way to answer them, in one sentence.</p></div></div>
+    <div class="b-front"><p>Pull out an example</p><div role="group" aria-label="Choose an example"><button type="button" aria-pressed="true" data-sheet="sheet-maths">Maths</button><button type="button" aria-pressed="false" data-sheet="sheet-computing">Code</button><button type="button" aria-pressed="false" data-sheet="sheet-humanities">Essay</button></div></div>
+  </div>
+</div>
+</div>
+<main id="main">
+<section class="section wrap">
+  <div class="title-row"><h2>Five ways we can help</h2><p>Pick the one closest to where you’re stuck. We can adjust once we’ve seen the task.</p></div>
+  <div class="stack">
+<article class="card" style="--i:0" data-folder="service-guidance.html">
+  <div class="tab yellow light">Assignment guidance</div>
+  <div class="card-body yellow light">
+    <div><h3>Get a plan before you start writing.</h3><p>You’ve read the brief three times and still don’t know where to begin. We turn it into a plan you can follow.</p><a class="btn" href="service-guidance.html">See what you get<svg class="arrow" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+    <img src="assets/img/guidance.webp" alt="A student writing on paper at a wooden desk" width="1200" height="900" loading="lazy">
+  </div>
+</article>
+<article class="card" style="--i:1" data-folder="service-tutoring.html">
+  <div class="tab pink light">One-to-one tutoring</div>
+  <div class="card-body pink light">
+    <div><h3>Work through the topic live with a tutor.</h3><p>Some topics need a conversation. Bring your course material and stop the tutor whenever it gets confusing.</p><a class="btn" href="service-tutoring.html">See what you get<svg class="arrow" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+    <img src="assets/img/tutoring.webp" alt="Two people working through a problem at a computer" width="1200" height="900" loading="lazy">
+  </div>
+</article>
+<article class="card" style="--i:2" data-folder="service-solutions.html">
+  <div class="tab aqua light">Worked solutions</div>
+  <div class="card-body aqua light">
+    <div><h3>See a similar problem solved, step by step.</h3><p>We solve a problem like yours and give the reason for every line, so you can do the next one alone.</p><a class="btn" href="service-solutions.html">See what you get<svg class="arrow" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+    <img src="assets/img/solutions.webp" alt="A system of equations printed on a page" width="1200" height="900" loading="lazy">
+  </div>
+</article>
+<article class="card" style="--i:3" data-folder="service-editing.html">
+  <div class="tab orange light">Editing and feedback</div>
+  <div class="card-body orange light">
+    <div><h3>Improve the draft you’ve already written.</h3><p>The ideas are yours. We show you where the argument slips, where it drags and what a reader will question.</p><a class="btn" href="service-editing.html">See what you get<svg class="arrow" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+    <img src="assets/img/editing.webp" alt="A fountain pen writing on lined paper" width="1200" height="900" loading="lazy">
+  </div>
+</article>
+<article class="card" style="--i:4" data-folder="service-code.html">
+  <div class="tab ink dark">Code review and debugging</div>
+  <div class="card-body ink dark">
+    <div><h3>Find out why it breaks, and how to fix it.</h3><p>It worked yesterday. We track down the cause, explain it, and leave you with a fix you understand.</p><a class="btn" href="service-code.html">See what you get<svg class="arrow" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+    <img src="assets/img/code.webp" alt="A laptop with code on the screen" width="1200" height="900" loading="lazy">
+  </div>
+</article>
+</div>
+</section>
+<section class="section mist"><div class="wrap">
+  <div class="title-row"><h2>Open your subject</h2><p>Each folder has the topics we cover, where students get stuck, and a worked example.</p></div>
+  <div class="cabinet"><a class="folder cobalt dark" href="subject-maths.html" data-folder="subject-maths.html">
+  <span class="f-back"></span><img src="assets/img/maths.webp" alt="" width="1200" height="900" loading="lazy">
+  <span class="f-front"><strong>Maths and statistics</strong><span>7 topics</span></span></a>
+<a class="folder green dark" href="subject-science.html" data-folder="subject-science.html">
+  <span class="f-back"></span><img src="assets/img/science.webp" alt="" width="1200" height="900" loading="lazy">
+  <span class="f-front"><strong>Science</strong><span>6 topics</span></span></a>
+<a class="folder ink dark" href="subject-computing.html" data-folder="subject-computing.html">
+  <span class="f-back"></span><img src="assets/img/computing.webp" alt="" width="1200" height="900" loading="lazy">
+  <span class="f-front"><strong>Computing</strong><span>7 topics</span></span></a>
+<a class="folder orange light" href="subject-engineering.html" data-folder="subject-engineering.html">
+  <span class="f-back"></span><img src="assets/img/engineering.webp" alt="" width="1200" height="900" loading="lazy">
+  <span class="f-front"><strong>Engineering</strong><span>6 topics</span></span></a>
+<a class="folder yellow light" href="subject-business.html" data-folder="subject-business.html">
+  <span class="f-back"></span><img src="assets/img/business.webp" alt="" width="1200" height="900" loading="lazy">
+  <span class="f-front"><strong>Business and finance</strong><span>7 topics</span></span></a>
+<a class="folder pink light" href="subject-humanities.html" data-folder="subject-humanities.html">
+  <span class="f-back"></span><img src="assets/img/humanities.webp" alt="" width="1200" height="900" loading="lazy">
+  <span class="f-front"><strong>Humanities</strong><span>6 topics</span></span></a>
+<a class="folder plum dark" href="subject-law.html" data-folder="subject-law.html">
+  <span class="f-back"></span><img src="assets/img/law.webp" alt="" width="1200" height="900" loading="lazy">
+  <span class="f-front"><strong>Law and social science</strong><span>6 topics</span></span></a>
+<a class="folder aqua light" href="subject-health.html" data-folder="subject-health.html">
+  <span class="f-back"></span><img src="assets/img/health.webp" alt="" width="1200" height="900" loading="lazy">
+  <span class="f-front"><strong>Health</strong><span>6 topics</span></span></a></div>
+</div></section>
+<section class="section wrap how">
+  <div class="how-photo"><img src="assets/img/group.webp" alt="Three students laughing and working around a table with laptops" width="1200" height="900" loading="lazy"></div>
+  <div><h2>From stuck to sorted</h2><ol class="steps"><li><h3>Send the task</h3><p>Tell us the subject, your level and the deadline. Add the brief or your draft if you have one.</p></li><li><h3>Get a price</h3><p>We read the task and reply with a price and a delivery time. You decide whether to go ahead.</p></li><li><h3>Work through it</h3><p>You get the explanation, feedback or live session, and can ask about anything that isn’t clear.</p></li></ol><a class="btn" href="how-it-works.html">See how it works<svg class="arrow" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+</section>
+<section class="section yellow light"><div class="wrap faq-row">
+  <div><h2>Before you ask</h2><a class="btn" href="faq.html">Read all questions<svg class="arrow" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+  <div><details><summary>Will you write my assignment for me to hand in?</summary><p>No. We explain, tutor, edit and show worked examples, and the work you submit stays your own. The <a href="integrity.html">academic integrity page</a> sets out where the line is.</p></details><details><summary>How much does it cost?</summary><p>It depends on the subject, the level, the length of the task and how soon you need it. You get a price before any work starts.</p></details><details><summary>I’m in a different time zone. Does that matter?</summary><p>No. Put your country in the form, and we’ll read your deadline in your local time.</p></details></div>
+</div></section>
+</main>
+<footer class="foot ink dark">
+  <div class="wrap">
+    <div class="foot-ask">
+      <h2>What are you stuck on?</h2>
+      <form class="ask" action="request.html"><label class="sr" for="ask-foot">Subject or topic</label><input id="ask-foot" name="subject" placeholder="Calculus, essay, Python…" required><button class="btn">Get a quote<svg class="arrow" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button></form>
+    </div>
+    <div class="foot-links">
+      <div><a class="logo" href="index.html">Home Assignment</a><p>Study help for school, college and university students, wherever they are.</p></div>
+      <div><h3>Services</h3><a href="service-guidance.html">Assignment guidance</a><a href="service-tutoring.html">One-to-one tutoring</a><a href="service-solutions.html">Worked solutions</a><a href="service-editing.html">Editing and feedback</a><a href="service-code.html">Code review and debugging</a></div>
+      <div><h3>Subjects</h3><a href="subject-maths.html">Maths and statistics</a><a href="subject-science.html">Science</a><a href="subject-computing.html">Computing</a><a href="subject-engineering.html">Engineering</a><a href="subject-business.html">Business and finance</a><a href="subject-humanities.html">Humanities</a><a href="subject-law.html">Law and social science</a><a href="subject-health.html">Health</a></div>
+      <div><h3>More</h3><a href="examples.html">Worked examples</a><a href="how-it-works.html">How it works</a><a href="pricing.html">Pricing</a><a href="faq.html">FAQ</a><a href="integrity.html">Academic integrity</a></div>
+    </div>
+    <div class="motion-ask" hidden><p></p><button class="btn small" type="button"></button></div>
+  </div>
+</footer>
+<span id="end"></span>
+</body>
+</html>

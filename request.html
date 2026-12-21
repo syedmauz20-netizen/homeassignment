@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Get a quote | Home Assignment</title>
+<meta name="description" content="Tell us the subject, level and deadline, and get a price before any work starts.">
+<link rel="icon" href="assets/favicon.svg">
+<link rel="preload" href="assets/gabarito.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/style.css">
+<link rel="expect" href="#end" blocking="render">
+<script src="assets/transitions.js"></script>
+<script src="assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="head cobalt dark">
+<header class="wrap top">
+  <a class="logo" href="index.html">Home Assignment</a>
+  <nav class="links" aria-label="Main"><a href="services.html">Services</a><a href="subjects.html">Subjects</a><a href="examples.html">Examples</a><a href="how-it-works.html">How it works</a><a href="pricing.html">Pricing</a></nav>
+  <a class="btn small" href="request.html">Get a quote</a>
+  <button class="menu-btn" type="button" popovertarget="menu" aria-label="Open menu"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M3 8h18M3 16h18" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg></button>
+</header>
+<nav class="menu" id="menu" popover aria-label="Menu">
+  <button type="button" popovertarget="menu" popovertargetaction="hide">Close</button>
+  <a href="services.html">Services</a><a href="subjects.html">Subjects</a><a href="examples.html">Examples</a><a href="how-it-works.html">How it works</a><a href="pricing.html">Pricing</a><a href="faq.html">FAQ</a><a href="request.html">Get a quote</a>
+</nav>
+<div class="wrap intro"><div><h1>Tell us where you’re stuck</h1><p class="lead">Three short steps. The more of the brief you include, the more accurate the price.</p></div></div>
+</div>
+<main id="main">
+<section class="section wrap form-row">
+  <form id="request-form" method="post">
+    <p class="notice"><strong>Requests aren’t open yet.</strong> You can look through the form, but it won’t send anything.</p>
+    <ol class="progress" hidden><li aria-current="step">Task</li><li>Details</li><li>You</li></ol>
+    <fieldset><legend>What’s the task?</legend>
+      <div><label for="subject">Subject or topic</label><input id="subject" name="subject" required></div>
+      <div class="pair"><div><label for="service">Type of help</label><select id="service" name="service" required><option value="">Choose one</option><option>Assignment guidance</option><option>One-to-one tutoring</option><option>Worked solutions</option><option>Editing and feedback</option><option>Code review and debugging</option><option>Not sure yet</option></select></div>
+      <div><label for="level">Level</label><select id="level" name="level" required><option value="">Choose one</option><option>School</option><option>College</option><option>Undergraduate</option><option>Postgraduate</option></select></div></div>
+    </fieldset>
+    <fieldset><legend>Give us the details</legend>
+      <div><label for="details">What do you need help with? <span class="hint">Paste the question, and say which part you’re stuck on.</span></label><textarea id="details" name="details" required></textarea></div>
+      <div><label for="files">Brief or draft (optional) <span class="hint">PDF, Word, image or text files.</span></label><input id="files" name="files" type="file" multiple accept=".pdf,.doc,.docx,.txt,image/*"></div>
+      <div class="pair"><div><label for="deadline">Deadline</label><input id="deadline" name="deadline" type="date" required></div>
+      <div><label for="country">Country</label><input id="country" name="country" autocomplete="country-name" required></div></div>
+    </fieldset>
+    <fieldset><legend>Where should the quote go?</legend>
+      <div><label for="name">Name</label><input id="name" name="name" autocomplete="name" required></div>
+      <div><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required></div>
+      <label class="check"><input type="checkbox" name="integrity" required><span>I’ll use this help to learn, and the work I submit will be my own. <a href="integrity.html">Why we ask</a></span></label>
+    </fieldset>
+    <div class="form-nav"><button class="text-btn" type="button" data-back hidden>Back</button><button class="btn" id="submit" disabled>Request a quote</button></div>
+    <noscript><p class="notice">This form needs JavaScript turned on.</p></noscript>
+    <p class="notice" id="form-status" role="status" tabindex="-1" hidden><strong>Your request was not sent.</strong> Everything is filled in correctly, but online requests aren’t open yet.</p>
+  </form>
+  <aside class="summary" aria-label="Your request so far"><div class="summary-sheet"><h2>Your request</h2><dl>
+    <div><dt>Subject</dt><dd data-show="subject">Not added yet</dd></div><div><dt>Help</dt><dd data-show="service">Not added yet</dd></div><div><dt>Level</dt><dd data-show="level">Not added yet</dd></div><div><dt>Deadline</dt><dd data-show="deadline">Not added yet</dd></div>
+  </dl></div><div class="summary-front"></div></aside>
+</section>
+</main>
+<footer class="foot ink dark">
+  <div class="wrap">
+    <div class="foot-ask">
+      <h2>What are you stuck on?</h2>
+      <form class="ask" action="request.html"><label class="sr" for="ask-foot">Subject or topic</label><input id="ask-foot" name="subject" placeholder="Calculus, essay, Python…" required><button class="btn">Get a quote<svg class="arrow" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button></form>
+    </div>
+    <div class="foot-links">
+      <div><a class="logo" href="index.html">Home Assignment</a><p>Study help for school, college and university students, wherever they are.</p></div>
+      <div><h3>Services</h3><a href="service-guidance.html">Assignment guidance</a><a href="service-tutoring.html">One-to-one tutoring</a><a href="service-solutions.html">Worked solutions</a><a href="service-editing.html">Editing and feedback</a><a href="service-code.html">Code review and debugging</a></div>
+      <div><h3>Subjects</h3><a href="subject-maths.html">Maths and statistics</a><a href="subject-science.html">Science</a><a href="subject-computing.html">Computing</a><a href="subject-engineering.html">Engineering</a><a href="subject-business.html">Business and finance</a><a href="subject-humanities.html">Humanities</a><a href="subject-law.html">Law and social science</a><a href="subject-health.html">Health</a></div>
+      <div><h3>More</h3><a href="examples.html">Worked examples</a><a href="how-it-works.html">How it works</a><a href="pricing.html">Pricing</a><a href="faq.html">FAQ</a><a href="integrity.html">Academic integrity</a></div>
+    </div>
+    <div class="motion-ask" hidden><p></p><button class="btn small" type="button"></button></div>
+  </div>
+</footer>
+<span id="end"></span>
+</body>
+</html>
