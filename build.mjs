@@ -21,7 +21,7 @@ function page(file, {title, desc, color, tone, head, body, folder}) {
 <title>${title}</title>
 <meta name="description" content="${desc}">
 <link rel="icon" href="assets/favicon.svg">
-<link rel="preload" href="assets/gabarito.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/schibsted-grotesk.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/style.css">
 <link rel="expect" href="#end" blocking="render">
 <script src="assets/transitions.js"></script>
@@ -45,7 +45,7 @@ ${head.trim()}
 <main id="main">
 ${(body ?? '').trim()}
 </main>
-<footer class="foot ink dark">
+<footer class="foot navy dark">
   <div class="wrap">
     <div class="foot-ask">
       <h2>What are you stuck on?</h2>
@@ -70,9 +70,9 @@ const askForm = id => `<form class="ask" action="request.html"><label class="sr"
 const intro = (h1, lead, extra = '') => `<div class="wrap intro"><div><h1>${h1}</h1><p class="lead">${lead}</p>${extra}</div></div>`;
 const introPhoto = (h1, lead, id, alt, extra = '') => `<div class="wrap intro has-photo"><div><h1>${h1}</h1><p class="lead">${lead}</p>${extra}</div><div class="photo-sheet">${img(id, alt, false)}</div></div>`;
 
-const folder = s => `<a class="folder ${s.color} ${s.tone}" href="subject-${s.id}.html" data-folder="subject-${s.id}.html">
-  <span class="f-back"></span>${img(s.id, '')}
-  <span class="f-front"><strong>${s.name}</strong><span>${s.topics.length} topics</span></span></a>`;
+const folder = s => `<a class="folder" href="subject-${s.id}.html" data-folder="subject-${s.id}.html">
+  <span class="f-photo">${img(s.id, '')}</span>
+  <span class="f-text"><strong>${s.name}</strong><span>${s.topics.length} topics${arrow}</span></span></a>`;
 
 const solve = (s, tag = 'h2') => `<div class="solve" id="ex-${s.id}">
   <${tag}>${s.ex.q}</${tag}>
@@ -107,7 +107,7 @@ const heroSheets = [['maths', 'Maths'], ['computing', 'Code'], ['humanities', 'E
 page('index.html', {
   title: `${site}: homework and assignment help in any subject`,
   desc: 'Tutoring, worked solutions, editing and code review for school, college and university students worldwide. Send your task and get a price first.',
-  color: 'cobalt', tone: 'dark',
+  color: 'navy', tone: 'dark',
   head: `<div class="wrap hero">
   <div>
     <h1>Understand your assignment, then finish it.</h1>
@@ -118,7 +118,7 @@ page('index.html', {
   <div class="binder">
     <div class="b-back"></div>
     ${heroSheets.map(([id], i) => sheet(id, i)).join('\n    ')}
-    <div class="b-front"><p>Pull out an example</p><div role="group" aria-label="Choose an example">${heroSheets.map(([id, t], i) => `<button type="button" aria-pressed="${i === 0}" data-sheet="sheet-${id}">${t}</button>`).join('')}</div></div>
+    <div class="b-front"><p>See an example</p><div role="group" aria-label="Choose an example">${heroSheets.map(([id, t], i) => `<button type="button" aria-pressed="${i === 0}" data-sheet="sheet-${id}">${t}</button>`).join('')}</div></div>
   </div>
 </div>`,
   body: `
@@ -127,21 +127,21 @@ page('index.html', {
   ${stack}
 </section>
 <section class="section mist"><div class="wrap">
-  <div class="title-row"><h2>Open your subject</h2><p>Each folder has the topics we cover, where students get stuck, and a worked example.</p></div>
+  <div class="title-row"><h2>Browse by subject</h2><p>Each subject page lists the topics we cover, where students get stuck, and a worked example.</p></div>
   <div class="cabinet">${subjects.map(folder).join('\n')}</div>
 </div></section>
 <section class="section wrap how">
   <div class="how-photo">${img('group', 'Three students laughing and working around a table with laptops')}</div>
   <div><h2>From stuck to sorted</h2><ol class="steps">${steps.map(([h, p]) => `<li><h3>${h}</h3><p>${p}</p></li>`).join('')}</ol>${btn('how-it-works.html', 'See how it works')}</div>
 </section>
-<section class="section yellow light"><div class="wrap faq-row">
+<section class="section sky light"><div class="wrap faq-row">
   <div><h2>Before you ask</h2>${btn('faq.html', 'Read all questions')}</div>
   <div>${[faqs[1][1][0], faqs[0][1][0], faqs[2][1][0]].map(faqItem).join('')}</div>
 </div></section>`});
 
 page('services.html', {
   title: `Services | ${site}`, desc: 'Assignment guidance, one-to-one tutoring, worked solutions, editing and code review for students at every level.',
-  color: 'yellow', tone: 'light',
+  color: 'sky', tone: 'light',
   head: intro('Help that fits where you’re stuck', 'Can’t start, can’t follow it, or can’t finish? There’s a different kind of help for each.'),
   body: `<section class="section wrap">${stack.replaceAll('h3>', 'h2>')}</section>`});
 
@@ -156,13 +156,13 @@ services.forEach((s, i) => {
   <div><h2>What to send us</h2>${list(s.send)}</div>
 </section>
 <section class="section mist"><div class="wrap narrow"><h2>What stays yours</h2><p class="lead">The work you hand in. We help you understand and improve it; we don’t write it for you. <a href="integrity.html">Read where we draw the line</a>.</p></div></section>
-<a class="next ${next.color} ${next.tone}" href="service-${next.id}.html" data-folder="service-${next.id}.html"><span class="wrap"><span>Next service</span><strong>${next.name}${arrow}</strong></span></a>`});
+<a class="next mist light" href="service-${next.id}.html" data-folder="service-${next.id}.html"><span class="wrap"><span>Next service</span><strong>${next.name}${arrow}</strong></span></a>`});
 });
 
 page('subjects.html', {
   title: `Subjects | ${site}`, desc: 'Search homework and assignment help by subject: maths, science, computing, engineering, business, humanities, law and health.',
-  color: 'pink', tone: 'light',
-  head: intro('Find your subject', 'Search a topic, or open a folder to see what’s inside.', `<div class="ask search"><label class="sr" for="subject-search">Search topics</label><input type="search" id="subject-search" placeholder="Try statistics or Java" autocomplete="off"></div>`),
+  color: 'sky', tone: 'light',
+  head: intro('Find your subject', 'Search for a topic, or open a subject to see what’s covered.', `<div class="ask search"><label class="sr" for="subject-search">Search topics</label><input type="search" id="subject-search" placeholder="Try statistics or Java" autocomplete="off"></div>`),
   body: `
 <section class="section wrap">
   <p id="no-match" class="lead" role="status" hidden>No match in our list. <a href="request.html">Send your subject anyway</a> and we’ll tell you if we can help.</p>
@@ -180,18 +180,18 @@ subjects.forEach((s, i) => {
   <div><h2>Where students get stuck</h2>${list(s.stuck, ' dots')}</div>
 </section>
 <section class="section mist"><div class="wrap solve-row"><p class="solve-intro">Try it before you look. Open one step at a time.</p>${solve(s)}</div></section>
-<a class="next ${next.color} ${next.tone}" href="subject-${next.id}.html" data-folder="subject-${next.id}.html"><span class="wrap"><span>Next subject</span><strong>${next.name}${arrow}</strong></span></a>`});
+<a class="next mist light" href="subject-${next.id}.html" data-folder="subject-${next.id}.html"><span class="wrap"><span>Next subject</span><strong>${next.name}${arrow}</strong></span></a>`});
 });
 
 page('examples.html', {
   title: `Worked examples | ${site}`, desc: 'Eight worked examples, one per subject, with the reason for every step.',
-  color: 'orange', tone: 'light',
+  color: 'sky', tone: 'light',
   head: intro('See how we explain things', 'Eight problems, one from each subject. Try each one yourself, then open the steps.', `<div class="jump">${subjects.map(s => `<a href="#ex-${s.id}">${s.name}</a>`).join('')}</div>`),
   body: subjects.map(s => `<section class="example"><div class="wrap solve-row"><a class="badge ${s.color} ${s.tone}" href="subject-${s.id}.html">${s.name}</a>${solve(s)}</div></section>`).join('\n')});
 
 page('how-it-works.html', {
   title: `How it works | ${site}`, desc: 'Send the task, get a price, then work through it with a tutor.',
-  color: 'aqua', tone: 'light',
+  color: 'sky', tone: 'light',
   head: introPhoto('Three steps from stuck to sorted', 'You always know the price and the delivery time before you decide.', 'stuck', 'A student with headphones thinking in front of a laptop', btn('request.html', 'Send your task')),
   body: `
 <section class="section wrap"><ol class="steps big">
@@ -202,7 +202,7 @@ page('how-it-works.html', {
 
 page('pricing.html', {
   title: `Pricing | ${site}`, desc: 'How we price help: what changes the cost and what to send for an accurate quote.',
-  color: 'green', tone: 'dark',
+  color: 'sky', tone: 'light',
   head: intro('You see the price first', 'Every task is different, so we price each one after reading it. Asking is free.', btn('request.html', 'Get a quote')),
   body: `
 <section class="section wrap">
@@ -218,26 +218,26 @@ page('pricing.html', {
 
 page('faq.html', {
   title: `FAQ | ${site}`, desc: 'Answers about price, academic integrity, levels, deadlines and time zones.',
-  color: 'plum', tone: 'dark',
+  color: 'sky', tone: 'light',
   head: intro('Questions students ask', 'Can’t find yours? Put it in the details box when you <a href="request.html">ask for a quote</a>.'),
   body: `<section class="section wrap">${faqs.map(([h, items]) => `<div class="faq-row"><h2>${h}</h2><div>${items.map(faqItem).join('')}</div></div>`).join('')}</section>`});
 
 page('integrity.html', {
   title: `Academic integrity | ${site}`, desc: 'What we help with, what we refuse, and how to use our help within your school’s rules.',
-  color: 'ink', tone: 'dark',
+  color: 'sky', tone: 'light',
   head: intro('The work you hand in is yours', 'Our help should leave you able to do it yourself.'),
   body: `
 <section class="section wrap two">
   <div><h2>What we do</h2>${list(['Explain a topic, a method or a brief', 'Solve similar problems and show each step', 'Comment on drafts you’ve written', 'Help you find the fault in your own code'])}</div>
   <div><h2>What we don’t do</h2><ul class="ticks no"><li>Write work for you to submit as your own</li><li>Sit or help with live exams, tests or quizzes</li><li>Log in to a course or account as you</li></ul></div>
 </section>
-<section class="section yellow light"><div class="wrap narrow"><h2>Check your school’s rules</h2><p class="lead">Schools differ on what outside help is allowed, especially editing. If you aren’t sure, ask your teacher first, and credit any help your school asks you to declare.</p></div></section>`});
+<section class="section sky light"><div class="wrap narrow"><h2>Check your school’s rules</h2><p class="lead">Schools differ on what outside help is allowed, especially editing. If you aren’t sure, ask your teacher first, and credit any help your school asks you to declare.</p></div></section>`});
 
 const field = (id, label, control, hint = '') => `<div><label for="${id}">${label}${hint && ` <span class="hint">${hint}</span>`}</label>${control}</div>`;
 const options = o => `<option value="">Choose one</option>${o.map(x => `<option>${x}</option>`).join('')}`;
 page('request.html', {
   title: `Get a quote | ${site}`, desc: 'Tell us the subject, level and deadline, and get a price before any work starts.',
-  color: 'cobalt', tone: 'dark',
+  color: 'sky', tone: 'light',
   head: intro('Tell us where you’re stuck', 'Three short steps. The more of the brief you include, the more accurate the price.'),
   body: `
 <section class="section wrap form-row">
@@ -270,5 +270,5 @@ page('request.html', {
 </section>`});
 
 page('404.html', {
-  title: `Page not found | ${site}`, desc: 'This page doesn’t exist.', color: 'orange', tone: 'light',
-  head: intro('This page isn’t in the folder', 'The link may be old or mistyped. Your subject is probably still here.', btn('subjects.html', 'Browse subjects'))});
+  title: `Page not found | ${site}`, desc: 'This page doesn’t exist.', color: 'sky', tone: 'light',
+  head: intro('We couldn’t find that page', 'The link may be old or mistyped. Your subject is probably still here.', btn('subjects.html', 'Browse subjects'))});
