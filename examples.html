@@ -14,7 +14,7 @@
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<div class="head sky light">
+<div class="head orange light">
 <header class="wrap top">
   <a class="logo" href="index.html">Home Assignment</a>
   <nav class="links" aria-label="Main"><a href="services.html">Services</a><a href="subjects.html">Subjects</a><a href="examples.html" aria-current="page">Examples</a><a href="how-it-works.html">How it works</a><a href="pricing.html">Pricing</a></nav>
@@ -25,70 +25,70 @@
   <button type="button" popovertarget="menu" popovertargetaction="hide">Close</button>
   <a href="services.html">Services</a><a href="subjects.html">Subjects</a><a href="examples.html" aria-current="page">Examples</a><a href="how-it-works.html">How it works</a><a href="pricing.html">Pricing</a><a href="faq.html">FAQ</a><a href="request.html">Get a quote</a>
 </nav>
-<div class="wrap intro"><div><h1>See how we explain things</h1><p class="lead">Eight problems, one from each subject. Try each one yourself, then open the steps.</p><div class="jump"><a href="#ex-maths">Maths and statistics</a><a href="#ex-science">Science</a><a href="#ex-computing">Computing</a><a href="#ex-engineering">Engineering</a><a href="#ex-business">Business and finance</a><a href="#ex-humanities">Humanities</a><a href="#ex-law">Law and social science</a><a href="#ex-health">Health</a></div></div></div>
+<div class="wrap intro"><div><h1>Worked examples</h1><p class="lead">Eight sample problems, one from each subject area. Attempt each one, then reveal the solution step by step.</p><div class="jump"><a href="#ex-maths">Maths and statistics</a><a href="#ex-science">Science</a><a href="#ex-computing">Computing</a><a href="#ex-engineering">Engineering</a><a href="#ex-business">Business and finance</a><a href="#ex-humanities">Humanities</a><a href="#ex-law">Law and social science</a><a href="#ex-health">Health</a></div></div></div>
 </div>
 <main id="main">
-<section class="example"><div class="wrap solve-row"><a class="badge navy dark" href="subject-maths.html">Maths and statistics</a><div class="solve" id="ex-maths">
+<section class="example"><div class="wrap solve-row"><a class="badge cobalt dark" href="subject-maths.html">Maths and statistics</a><div class="solve" id="ex-maths">
   <h2>Find the turning points of f(x) = x³ − 3x² + 1</h2>
   <ol><li><p class="work">f′(x) = 3x² − 6x = 3x(x − 2)</p><p class="why">Differentiate, then factorise.</p></li><li><p class="work">x = 0 or x = 2</p><p class="why">The slope is zero at a turning point.</p></li><li><p class="work">f″(0) = −6, so (0, 1) is a maximum</p><p class="why">f″(x) = 6x − 6. Negative means the curve bends down.</p></li><li><p class="work">f″(2) = 6, so (2, −3) is a minimum</p><p class="why">Positive means the curve bends up.</p></li></ol>
-  <p class="tip"><strong>Tutor’s note.</strong> Put x back into f, not f′, to get the y-value. It’s an easy mark to lose.</p>
-  <div class="solve-nav" hidden><button class="btn small" type="button" data-next>Show the next step</button><button class="text-btn" type="button" data-all>Show all</button></div>
+  <p class="tip"><strong>Key point.</strong> Substitute x into f, not f′, to find each y-coordinate.</p>
+  <div class="solve-nav" hidden><button class="btn small" type="button" data-next>Reveal next step</button><button class="text-btn" type="button" data-all>Show all</button></div>
 </div></div></section>
-<section class="example"><div class="wrap solve-row"><a class="badge navy dark" href="subject-science.html">Science</a><div class="solve" id="ex-science">
+<section class="example"><div class="wrap solve-row"><a class="badge green dark" href="subject-science.html">Science</a><div class="solve" id="ex-science">
   <h2>A ball is dropped from 20 m. How fast is it moving when it lands?</h2>
   <ol><li><p class="work">s = 20 m, u = 0, a = 9.8 m/s², v = ?</p><p class="why">List what you know. “Dropped” means it starts at rest.</p></li><li><p class="work">v² = u² + 2as</p><p class="why">Pick the equation without time, because time isn’t given.</p></li><li><p class="work">v² = 0 + 2 × 9.8 × 20 = 392</p><p class="why">Substitute with units already in metres and seconds.</p></li><li><p class="work">v ≈ 19.8 m/s</p><p class="why">Take the square root.</p></li></ol>
-  <p class="tip"><strong>Tutor’s note.</strong> The mass isn’t given because you don’t need it. This ignores air resistance, so say so in your answer.</p>
-  <div class="solve-nav" hidden><button class="btn small" type="button" data-next>Show the next step</button><button class="text-btn" type="button" data-all>Show all</button></div>
+  <p class="tip"><strong>Key point.</strong> Mass is not required. The model assumes negligible air resistance, so state this assumption in your answer.</p>
+  <div class="solve-nav" hidden><button class="btn small" type="button" data-next>Reveal next step</button><button class="text-btn" type="button" data-all>Show all</button></div>
 </div></div></section>
-<section class="example"><div class="wrap solve-row"><a class="badge navy dark" href="subject-computing.html">Computing</a><div class="solve" id="ex-computing">
-  <h2>Why does this average function crash on some inputs?</h2>
+<section class="example"><div class="wrap solve-row"><a class="badge ink dark" href="subject-computing.html">Computing</a><div class="solve" id="ex-computing">
+  <h2>Why does this average function fail on some inputs?</h2>
   <ol><li><pre><code>def average(marks):
     return sum(marks) / len(marks)</code></pre><p class="why">Start from the code as written.</p></li><li><pre><code>average([])  # ZeroDivisionError</code></pre><p class="why">Try the smallest input. An empty list has length 0.</p></li><li><pre><code>def average(marks):
     if not marks:
         return None
     return sum(marks) / len(marks)</code></pre><p class="why">Handle the empty list before dividing.</p></li></ol>
-  <p class="tip"><strong>Tutor’s note.</strong> Now try it yourself: what should happen if one of the marks is missing?</p>
-  <div class="solve-nav" hidden><button class="btn small" type="button" data-next>Show the next step</button><button class="text-btn" type="button" data-all>Show all</button></div>
+  <p class="tip"><strong>Key point.</strong> Next, consider how the function should handle missing or invalid values.</p>
+  <div class="solve-nav" hidden><button class="btn small" type="button" data-next>Reveal next step</button><button class="text-btn" type="button" data-all>Show all</button></div>
 </div></div></section>
-<section class="example"><div class="wrap solve-row"><a class="badge navy dark" href="subject-engineering.html">Engineering</a><div class="solve" id="ex-engineering">
+<section class="example"><div class="wrap solve-row"><a class="badge orange light" href="subject-engineering.html">Engineering</a><div class="solve" id="ex-engineering">
   <h2>A 4 Ω and a 12 Ω resistor are in parallel across 12 V. Find the total current.</h2>
   <ol><li><p class="work">1/R = 1/4 + 1/12 = 4/12</p><p class="why">In parallel, add the reciprocals.</p></li><li><p class="work">R = 3 Ω</p><p class="why">Flip it back. It must be smaller than the smallest resistor.</p></li><li><p class="work">I = V/R = 12/3 = 4 A</p><p class="why">Ohm’s law on the combined resistance.</p></li><li><p class="work">12/4 + 12/12 = 3 + 1 = 4 A</p><p class="why">Check it: add the current in each branch.</p></li></ol>
-  <p class="tip"><strong>Tutor’s note.</strong> Forgetting to flip 1/R is the classic slip. The branch check catches it.</p>
-  <div class="solve-nav" hidden><button class="btn small" type="button" data-next>Show the next step</button><button class="text-btn" type="button" data-all>Show all</button></div>
+  <p class="tip"><strong>Key point.</strong> Always invert the sum of reciprocals. Checking the branch currents confirms the result.</p>
+  <div class="solve-nav" hidden><button class="btn small" type="button" data-next>Reveal next step</button><button class="text-btn" type="button" data-all>Show all</button></div>
 </div></div></section>
-<section class="example"><div class="wrap solve-row"><a class="badge navy dark" href="subject-business.html">Business and finance</a><div class="solve" id="ex-business">
+<section class="example"><div class="wrap solve-row"><a class="badge yellow light" href="subject-business.html">Business and finance</a><div class="solve" id="ex-business">
   <h2>Fixed costs are $6,000. Each unit sells for $25 and costs $10 to make. How many units to break even?</h2>
   <ol><li><p class="work">25 − 10 = $15 per unit</p><p class="why">This is the contribution: what each sale adds towards fixed costs.</p></li><li><p class="work">6,000 ÷ 15 = 400 units</p><p class="why">Divide fixed costs by the contribution.</p></li><li><p class="work">Revenue: 400 × 25 = $10,000</p><p class="why">Check it, starting with the money coming in.</p></li><li><p class="work">Costs: 6,000 + 400 × 10 = $10,000</p><p class="why">They match, so profit is zero at 400 units.</p></li></ol>
-  <p class="tip"><strong>Tutor’s note.</strong> If the answer isn’t a whole number, round up. You can’t sell part of a unit.</p>
-  <div class="solve-nav" hidden><button class="btn small" type="button" data-next>Show the next step</button><button class="text-btn" type="button" data-all>Show all</button></div>
+  <p class="tip"><strong>Key point.</strong> If the result is not a whole number, round up to the next unit.</p>
+  <div class="solve-nav" hidden><button class="btn small" type="button" data-next>Reveal next step</button><button class="text-btn" type="button" data-all>Show all</button></div>
 </div></div></section>
-<section class="example"><div class="wrap solve-row"><a class="badge navy dark" href="subject-humanities.html">Humanities</a><div class="solve" id="ex-humanities">
-  <h2>“My teacher says my thesis is too vague.” How do you sharpen it?</h2>
-  <ol><li><p class="work">Social media is bad for teenagers in many ways.</p><p class="why">The draft. It’s too broad to prove in one essay.</p></li><li><p class="work">Which effect? On whom? Why does it happen?</p><p class="why">Ask three questions to narrow it.</p></li><li><p class="work">Late-night phone use hurts teenagers’ schoolwork because it cuts into their sleep.</p><p class="why">One way to answer them, in one sentence.</p></li></ol>
-  <p class="tip"><strong>Tutor’s note.</strong> Each paragraph can now support one part of that sentence.</p>
-  <div class="solve-nav" hidden><button class="btn small" type="button" data-next>Show the next step</button><button class="text-btn" type="button" data-all>Show all</button></div>
+<section class="example"><div class="wrap solve-row"><a class="badge pink light" href="subject-humanities.html">Humanities</a><div class="solve" id="ex-humanities">
+  <h2>How can a vague thesis statement be made specific and arguable?</h2>
+  <ol><li><p class="work">Social media is bad for teenagers in many ways.</p><p class="why">Original draft: too broad to argue in a single essay.</p></li><li><p class="work">Which effect? On whom? Through what mechanism?</p><p class="why">Three questions that narrow the focus.</p></li><li><p class="work">Late-night phone use harms teenagers’ academic performance by reducing sleep.</p><p class="why">A focused, arguable thesis.</p></li></ol>
+  <p class="tip"><strong>Key point.</strong> Each body paragraph can now support one element of the thesis.</p>
+  <div class="solve-nav" hidden><button class="btn small" type="button" data-next>Reveal next step</button><button class="text-btn" type="button" data-all>Show all</button></div>
 </div></div></section>
-<section class="example"><div class="wrap solve-row"><a class="badge navy dark" href="subject-law.html">Law and social science</a><div class="solve" id="ex-law">
+<section class="example"><div class="wrap solve-row"><a class="badge plum dark" href="subject-law.html">Law and social science</a><div class="solve" id="ex-law">
   <h2>A survey finds that students who sleep more get higher marks. Does sleep raise marks?</h2>
   <ol><li><p class="work">Sleep and marks rise together.</p><p class="why">State only what the survey shows: a correlation.</p></li><li><p class="work">Lower stress could improve both.</p><p class="why">Look for a third factor that explains the pattern.</p></li><li><p class="work">“More sleep is associated with higher marks.”</p><p class="why">Write a claim the evidence supports.</p></li><li><p class="work">Assign sleep times at random, then compare marks.</p><p class="why">Say what kind of study could test the cause.</p></li></ol>
-  <p class="tip"><strong>Tutor’s note.</strong> Watch the verbs. “Raises”, “causes” and “leads to” all claim more than a survey can show.</p>
-  <div class="solve-nav" hidden><button class="btn small" type="button" data-next>Show the next step</button><button class="text-btn" type="button" data-all>Show all</button></div>
+  <p class="tip"><strong>Key point.</strong> Choose verbs carefully. “Raises”, “causes” and “leads to” claim more than correlational data can support.</p>
+  <div class="solve-nav" hidden><button class="btn small" type="button" data-next>Reveal next step</button><button class="text-btn" type="button" data-all>Show all</button></div>
 </div></div></section>
-<section class="example"><div class="wrap solve-row"><a class="badge navy dark" href="subject-health.html">Health</a><div class="solve" id="ex-health">
+<section class="example"><div class="wrap solve-row"><a class="badge aqua light" href="subject-health.html">Health</a><div class="solve" id="ex-health">
   <h2>Practice question: 250 mg is prescribed. The stock is 500 mg in 5 ml. What volume is needed?</h2>
   <ol><li><p class="work">Needed: 250 mg. Stock: 500 mg in 5 ml.</p><p class="why">Both are in mg, so there’s nothing to convert.</p></li><li><p class="work">250 ÷ 500 × 5</p><p class="why">Amount needed, over amount in stock, times the volume.</p></li><li><p class="work">2.5 ml</p><p class="why">Work it out.</p></li><li><p class="work">Half the dose, half the volume.</p><p class="why">Check that the answer makes sense.</p></li></ol>
-  <p class="tip"><strong>Tutor’s note.</strong> Compare the units before you divide. Mixing mg and micrograms makes the answer 1,000 times wrong.</p>
-  <div class="solve-nav" hidden><button class="btn small" type="button" data-next>Show the next step</button><button class="text-btn" type="button" data-all>Show all</button></div>
+  <p class="tip"><strong>Key point.</strong> Confirm that units match before calculating. Confusing mg and micrograms produces a thousandfold error.</p>
+  <div class="solve-nav" hidden><button class="btn small" type="button" data-next>Reveal next step</button><button class="text-btn" type="button" data-all>Show all</button></div>
 </div></div></section>
 </main>
-<footer class="foot navy dark">
+<footer class="foot ink dark">
   <div class="wrap">
     <div class="foot-ask">
-      <h2>What are you stuck on?</h2>
-      <form class="ask" action="request.html"><label class="sr" for="ask-foot">Subject or topic</label><input id="ask-foot" name="subject" placeholder="Calculus, essay, Python…" required><button class="btn">Get a quote<svg class="arrow" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button></form>
+      <h2>Ready to get started?</h2>
+      <form class="ask" action="request.html"><label class="sr" for="ask-foot">Subject or topic</label><input id="ask-foot" name="subject" placeholder="Enter a subject, e.g. Calculus" required><button class="btn">Get a quote<svg class="arrow" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button></form>
     </div>
     <div class="foot-links">
-      <div><a class="logo" href="index.html">Home Assignment</a><p>Study help for school, college and university students, wherever they are.</p></div>
+      <div><a class="logo" href="index.html">Home Assignment</a><p>Academic support for school, college and university students worldwide.</p></div>
       <div><h3>Services</h3><a href="service-guidance.html">Assignment guidance</a><a href="service-tutoring.html">One-to-one tutoring</a><a href="service-solutions.html">Worked solutions</a><a href="service-editing.html">Editing and feedback</a><a href="service-code.html">Code review and debugging</a></div>
       <div><h3>Subjects</h3><a href="subject-maths.html">Maths and statistics</a><a href="subject-science.html">Science</a><a href="subject-computing.html">Computing</a><a href="subject-engineering.html">Engineering</a><a href="subject-business.html">Business and finance</a><a href="subject-humanities.html">Humanities</a><a href="subject-law.html">Law and social science</a><a href="subject-health.html">Health</a></div>
       <div><h3>More</h3><a href="examples.html">Worked examples</a><a href="how-it-works.html">How it works</a><a href="pricing.html">Pricing</a><a href="faq.html">FAQ</a><a href="integrity.html">Academic integrity</a></div>

@@ -34,7 +34,7 @@ document.querySelectorAll('.solve').forEach(box => {
   bar.hidden = false;
   const open = n => {
     rest.splice(0, n).forEach(el => { el.hidden = false; el.classList.add('opened'); });
-    if (rest.length === 1) bar.querySelector('[data-next]').textContent = 'Show the tutor’s note';
+    if (rest.length === 1) bar.querySelector('[data-next]').textContent = 'Reveal key point';
     bar.hidden = !rest.length;
   };
   bar.querySelector('[data-next]').addEventListener('click', () => open(1));
